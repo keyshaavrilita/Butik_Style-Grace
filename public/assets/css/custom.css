@@ -1,0 +1,145 @@
+/* ===== Custom Dashboard Butik ===== */
+.card {
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.table thead {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.text-muted a {
+  text-decoration: none;
+  color: #6c757d;
+}
+
+.text-muted a:hover {
+  color: #0d6efd;
+}
+
+.dashboard-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: #343a40;
+}
+
+.stat-card {
+  background: linear-gradient(135deg, #f8f9fa, #ffffff);
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+}
+
+/* ======= Table Classy Gold Style ======= */
+.table thead th {
+  background: linear-gradient(90deg, #f9e8b2, #f7d48b);
+  color: #5e4207;
+  font-weight: 600;
+  text-align: center;
+  border-bottom: 2px solid #f2c777 !important;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #fffaf0; /* krem lembut */
+}
+
+.table tbody tr:nth-child(odd) {
+  background-color: #fffdf7; /* putih kekuningan */
+}
+
+.table td, .table th {
+  vertical-align: middle !important;
+  text-align: center;
+}
+
+/* ======= Tombol Edit & Hapus ======= */
+.btn-warning {
+  background-color: #d4a017 !important; /* gold tua */
+  border: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.btn-warning:hover {
+  background-color: #b88a44 !important;
+}
+
+.btn-danger {
+  background-color: #d9777f !important; /* rose red lembut */
+  border: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.btn-danger:hover {
+  background-color: #b4585c !important;
+}
+
+/* ======= Card Judul ======= */
+.card-header h5 {
+  color: #b88a44;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* === Rapihin kolom aksi === */
+td .action-buttons {
+  display: flex;
+  justify-content: center; /* biar di tengah */
+  align-items: center;
+  gap: 8px; /* jarak antar tombol */
+}
+
+/* Biar tombol kecil tapi elegan */
+td .action-buttons .btn {
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+}
+
+/* FIX DASHBOARD PEGAWAI */
+
+/* Biar konten dashboard tidak ketutupan navbar/header */
+.container, 
+.pc-container, 
+.pc-content {
+  padding-top: 90px !important; /* sesuaikan tinggi header navbar */
+}
+
+/* Judul dashboard */
+.dashboard-title, h3 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: #007bff; /* biru seperti kasir */
+  margin-bottom: 1.5rem;
+}
+
+/* Card dashboard pegawai */
+.card {
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Warna angka di card */
+.text-primary {
+  color: #007bff !important;
+}
+.text-success {
+  color: #28a745 !important;
+}
+

@@ -13,16 +13,23 @@ return new class extends Migration
     {
         Schema::create('barangs', function (Blueprint $table) {
             $table->id();
+            $table->string('photo');
+            $table->string('nama_barang');
+            $table->integer('id_jenis');
+            $table->string('ukuran');
+            $table->string('warna');
+            $table->integer('stok');
             $table->timestamps();
         });
     }
 
     /**
      * Reverse the migrations.
-     * 
+     *
      */
     public function down(): void
     {
         Schema::dropIfExists('barangs');
     }
+
 };

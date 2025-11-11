@@ -12,6 +12,12 @@ class DetailPenjualanSeeder extends Seeder
      */
     public function run(): void
     {
-        //
+        DB::table('detail_penjualans')->insert([
+            'penjualan_id' => 1,
+            'barang_id' => 1,
+            'jumlah' => 3,
+            'harga_satuan' => 50000,
+            'harga' => 100000
+        ]);
     }
 }

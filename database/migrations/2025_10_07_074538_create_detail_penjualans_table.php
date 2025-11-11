@@ -11,8 +11,13 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('detail_penjualans', function (Blueprint $table) {
+         Schema::create('detail_penjualans', function (Blueprint $table) {
             $table->id();
+            $table->foreignId('penjualan_id')->constrained('penjualans')->onDelete('cascade');
+            $table->foreignId('barang_id')->constrained('barangs')->onDelete('cascade');
+            $table->integer('jumlah');
+            $table->decimal('harga_satuan', 15, 2);
+            $table->decimal('harga', 15, 2);
             $table->timestamps();
         });
     }

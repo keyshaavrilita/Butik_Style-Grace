@@ -13,6 +13,10 @@ return new class extends Migration
     {
         Schema::create('pegawais', function (Blueprint $table) {
             $table->id();
+            $table->string('nama_pegawai');
+            $table->string('username');
+            $table->string('password');
+            $table->integer('no_telp');
             $table->timestamps();
         });
     }

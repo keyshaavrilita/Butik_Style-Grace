@@ -4,6 +4,7 @@ namespace Database\Seeders;
 
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
+use Illuminate\Support\Facades\DB;
 
 class KasirSeeder extends Seeder
 {
@@ -12,6 +13,14 @@ class KasirSeeder extends Seeder
      */
     public function run(): void
     {
-        //
+        DB::table('kasirs')->insert([
+           [
+                'nama_kasir' => "Leah",
+                'username' => "Leah14",
+                'password' => bcrypt('1234567890'),
+                'no_telp' => 88989078,
+           ],
+           
+        ]);
     }
 }
